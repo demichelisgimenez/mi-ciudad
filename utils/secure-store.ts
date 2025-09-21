@@ -1,7 +1,7 @@
 import * as SecureStore from "expo-secure-store";
 import {IUser} from "@shared/models";
 
-const STORAGE_NAME = "SOCIAL_ARTISTS_"
+const STORAGE_NAME = "MI_CIUDAD_";
 
 export const STORAGE_KEYS = {
   JWT_TOKEN: 'jwtToken',

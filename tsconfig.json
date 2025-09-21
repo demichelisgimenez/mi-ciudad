@@ -6,9 +6,8 @@
       "@components/*": [
         "./components/*"
       ],
-      "@utils/*": [
-        "./utils/*"
-      ],
+      "@utils/*": 
+      ["./utils/*"],
       "@app/*": [
         "./app/*"
       ],

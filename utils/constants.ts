@@ -10,6 +10,11 @@ export const AUTH_ROUTES = {
 }
 
 export const TAB_ROUTES = {
-  HOME: 'home',
-  MY_NETWORK: 'my_network',
+  INICIO: 'Inicio',
+  ESCUELAS: 'Escuelas',
+  FARMACIAS: 'Farmacias',
+  RADIOS: 'Radios',
+  QR:'QR',
+  LOGIN:'Login',
+  NOTAS:'Notas'
 }

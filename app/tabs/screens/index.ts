@@ -1,4 +1,5 @@
-import HomeScreen from "./home";
-import MyNetworkScreen from './my-network'
+import InicioScreen from "./inicio";
+import MyNetworkScreen from './my-network';
+import lista_farmacias from "./farma/index";
 
-export {HomeScreen, MyNetworkScreen}
+export { InicioScreen, MyNetworkScreen, lista_farmacias };

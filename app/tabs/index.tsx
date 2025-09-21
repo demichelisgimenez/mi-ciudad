@@ -1,12 +1,13 @@
 import {Pressable, Text, TouchableOpacity} from 'react-native';
 import {createBottomTabNavigator} from "@react-navigation/bottom-tabs";
 import {TAB_ROUTES} from "@utils/constants";
-import {HomeScreen, MyNetworkScreen} from "./screens";
+import {InicioScreen, MyNetworkScreen, lista_farmacias} from "./screens";
 import MaterialIcons from '@expo/vector-icons/MaterialIcons';
 import {useContext} from "react";
 import {AUTH_ACTIONS, AuthContext} from "@shared/context/AuthContext";
 import {materialColors} from "@utils/colors";
 import {MaterialCommunityIcons} from "@expo/vector-icons";
+
 
 
 const Tab = createBottomTabNavigator();
@@ -30,16 +31,23 @@ export default function TabsScreen() {
             </TouchableOpacity>
         )
       }}>
-        <Tab.Screen name={TAB_ROUTES.HOME} component={HomeScreen}
+        <Tab.Screen name={TAB_ROUTES.INICIO} component={InicioScreen}
                     options={{
-                      title: "Home",
+                      title: "Inicio",
                       tabBarIcon: ({color, size}) => (
                           <MaterialCommunityIcons name="home" color={color} size={size}/>
                       )
                     }}
         />
-        <Tab.Screen name={TAB_ROUTES.MY_NETWORK} component={MyNetworkScreen} options={{
-          title: "My Network",
+        <Tab.Screen name={TAB_ROUTES.ESCUELAS} component={MyNetworkScreen} options={{
+          title: "Escuelas",
+          tabBarIcon: ({color, size}) => (
+              <MaterialCommunityIcons name="home" color={color} size={size}/>
+          )
+        }}/>
+              
+        <Tab.Screen name={TAB_ROUTES.FARMACIAS} component={lista_farmacias} options={{
+          title: "Farmacias",
           tabBarIcon: ({color, size}) => (
               <MaterialCommunityIcons name="home" color={color} size={size}/>
           )
